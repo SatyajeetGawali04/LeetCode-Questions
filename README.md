@@ -30,4 +30,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/SatyajeetGawali04/LeetCode-Questions/tree/master/0586-customer-placing-the-largest-number-of-orders) |
 | [0619-biggest-single-number](https://github.com/SatyajeetGawali04/LeetCode-Questions/tree/master/0619-biggest-single-number) |
 | [0627-swap-sex-of-employees](https://github.com/SatyajeetGawali04/LeetCode-Questions/tree/master/0627-swap-sex-of-employees) |
+| [1075-project-employees-i](https://github.com/SatyajeetGawali04/LeetCode-Questions/tree/master/1075-project-employees-i) |
 <!---LeetCode Topics End-->
