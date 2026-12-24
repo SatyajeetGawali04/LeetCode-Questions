@@ -33,5 +33,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0619-biggest-single-number](https://github.com/SatyajeetGawali04/LeetCode-Questions/tree/master/0619-biggest-single-number) |
 | [0627-swap-sex-of-employees](https://github.com/SatyajeetGawali04/LeetCode-Questions/tree/master/0627-swap-sex-of-employees) |
 | [1075-project-employees-i](https://github.com/SatyajeetGawali04/LeetCode-Questions/tree/master/1075-project-employees-i) |
+| [1729-find-followers-count](https://github.com/SatyajeetGawali04/LeetCode-Questions/tree/master/1729-find-followers-count) |
 | [1757-recyclable-and-low-fat-products](https://github.com/SatyajeetGawali04/LeetCode-Questions/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
