@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/SatyajeetGawali04/LeetCode-Questions/tree/master/1050-actors-and-directors-who-cooperated-at-least-three-times) |
 | [1068-product-sales-analysis-i](https://github.com/SatyajeetGawali04/LeetCode-Questions/tree/master/1068-product-sales-analysis-i) |
 | [1075-project-employees-i](https://github.com/SatyajeetGawali04/LeetCode-Questions/tree/master/1075-project-employees-i) |
+| [1179-reformat-department-table](https://github.com/SatyajeetGawali04/LeetCode-Questions/tree/master/1179-reformat-department-table) |
 | [1251-average-selling-price](https://github.com/SatyajeetGawali04/LeetCode-Questions/tree/master/1251-average-selling-price) |
 | [1729-find-followers-count](https://github.com/SatyajeetGawali04/LeetCode-Questions/tree/master/1729-find-followers-count) |
 | [1757-recyclable-and-low-fat-products](https://github.com/SatyajeetGawali04/LeetCode-Questions/tree/master/1757-recyclable-and-low-fat-products) |
