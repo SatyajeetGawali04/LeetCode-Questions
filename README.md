@@ -43,4 +43,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1251-average-selling-price](https://github.com/SatyajeetGawali04/LeetCode-Questions/tree/master/1251-average-selling-price) |
 | [1729-find-followers-count](https://github.com/SatyajeetGawali04/LeetCode-Questions/tree/master/1729-find-followers-count) |
 | [1757-recyclable-and-low-fat-products](https://github.com/SatyajeetGawali04/LeetCode-Questions/tree/master/1757-recyclable-and-low-fat-products) |
+| [3465-find-products-with-valid-serial-numbers](https://github.com/SatyajeetGawali04/LeetCode-Questions/tree/master/3465-find-products-with-valid-serial-numbers) |
 <!---LeetCode Topics End-->
